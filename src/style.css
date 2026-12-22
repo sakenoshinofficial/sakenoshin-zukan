@@ -299,44 +299,12 @@ code {
   }
 }
 
-/* 格子状の和紙風背景 */
+/* 酒紋の背景：生成り×淡い茶の市松模様（和紙風） */
 .bg-washi-grid {
-  background-color: #F6F2E8;
-  background-image:
-    /* 縦・横の細い和紙格子ライン */
-    linear-gradient(to right, rgba(168, 152, 124, 0.16) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(168, 152, 124, 0.16) 1px, transparent 1px),
-    /* 和紙の繊維・ちりめん風の微細な風合い */
-    radial-gradient(rgba(140, 122, 94, 0.08) 1px, transparent 0),
-    radial-gradient(rgba(255, 255, 255, 0.7) 1px, transparent 0);
-  background-size: 20px 20px, 20px 20px, 12px 12px, 16px 16px;
-  background-position: 0 0, 0 0, 0 0, 6px 8px;
-}
-
-/* 白と灰色の市松模様＋ほのかな和紙風テクスチャ */
-.bg-washi-grid-bk {
-  background-color: #F7F7F5;
-  background-image:
-    /* 市松模様（白系と淡い灰色系の交互ブロック） */
-    linear-gradient(45deg, rgba(168, 172, 178, 0.24) 25%, transparent 25%),
-    linear-gradient(-45deg, rgba(168, 172, 178, 0.24) 25%, transparent 25%),
-    linear-gradient(45deg, transparent 75%, rgba(168, 172, 178, 0.24) 75%),
-    linear-gradient(-45deg, transparent 75%, rgba(168, 172, 178, 0.24) 75%),
-    /* 和紙らしい微細な繊維感 */
-    radial-gradient(rgba(120, 124, 130, 0.06) 1px, transparent 0),
-    radial-gradient(rgba(255, 255, 255, 0.75) 1px, transparent 0);
-  background-size:
-    32px 32px,
-    32px 32px,
-    32px 32px,
-    32px 32px,
-    11px 11px,
-    15px 15px;
-  background-position:
-    0 0,
-    0 16px,
-    16px -16px,
-    -16px 0,
-    0 0,
-    5px 7px;
+  background-color: #faf6ee;
+  background-image: conic-gradient(#ede4d3 90deg,
+      #faf6ee 90deg 180deg,
+      #ede4d3 180deg 270deg,
+      #faf6ee 270deg);
+  background-size: 20px 20px;
 }
